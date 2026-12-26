@@ -1,8 +1,8 @@
 images:
   # from https://flutter.dev/docs/development/tools/sdk/releases
   - docker_tag: latest
-    flutter_version: 3.50.3
+    flutter_version: 3.50.4
   - docker_tag: stable
-    flutter_version: 3.50.3
+    flutter_version: 3.50.4
   - docker_tag: beta
     flutter_version: 3.52.0-0.2.pre
